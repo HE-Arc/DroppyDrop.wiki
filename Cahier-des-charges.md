@@ -22,4 +22,4 @@ Nous voulons créer un jeu mobile basé sur le language Android. Le but de ce je
 
 ## Maquette
 
-* [Première version](https://preview.ibb.co/gYEjeK/maquette_interface.png)
+![Première version](https://preview.ibb.co/gYEjeK/maquette_interface.png)
