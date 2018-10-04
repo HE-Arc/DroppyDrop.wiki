@@ -2,7 +2,7 @@
 ## Membres de l'équipe: Sergiy Goloviatinski, Kim Aurore Biloni, Luca Srdjenovic, inf3dlm-b
 
 ## Description
-Nous voulons créer un jeu mobile basé sur le language Android. Le but de ce jeu est de colorier une image de base vide (sans couleur, comme un chablon) sur l'écran. Notre pinceau (point de couleur) ne pourra être utiliser qu'avec le gyroscope du mobile.
+Nous voulons créer un jeu mobile basé sur le langage Android. Le but de ce jeu est de colorier une image de base vide (sans couleur, comme un chablon) sur l'écran. A l'aide du gyroscope, l'utilisateur déplace une goutte de couleur coloriant l'image. Lorsqu'il touche les bords(de l'écran ou de l'image), le téléphone vibre et le joueur perd alors des points. Cela influe son score.
 
 ## Objectifs
 
@@ -10,7 +10,7 @@ Nous voulons créer un jeu mobile basé sur le language Android. Le but de ce je
 
 * Menu de navigation (niveaux, paramètres, aide, crédits)
 * Utilisation du gyroscope
-* Utilisation de la vibration
+* Utilisation du vibreur
 * Animation de dessin
 * Gestion du score (temps, vie ou points) (seulement le meilleur score)
 
@@ -18,7 +18,8 @@ Nous voulons créer un jeu mobile basé sur le language Android. Le but de ce je
 
 * Importations d'une image
 * Seuillage de l'image
-* Menu de score (plusieurs scores pour chaque niveau
+* Menu de score (plusieurs scores pour chaque niveau)
+* faire vibrer l'image selon l'intensité du bruit ambiant (utilisation du microphone)
 
 ## Maquette
 
