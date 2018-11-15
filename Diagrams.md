@@ -2,4 +2,7 @@
 
 This page contain all the diagrams of the project.
 ## Class diagram
-**TODO**
+**TODO Kim**
+
+## Model diagram
+**TODO Sergiy**
