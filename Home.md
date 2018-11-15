@@ -1,3 +1,5 @@
+[[/ressources/images/Droppy Drop.png]]
+
 # Home
 
 Here is all the documentation about our android game. You can check the following pages :
