@@ -1,6 +1,7 @@
 [[/ressources/images/Droppy Drop.png]]
 
 # Home
+**The latest version of our project is on the dev branch**
 
 Here is all the documentation about our android game. You can check the following pages :
 
