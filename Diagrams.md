@@ -8,6 +8,10 @@ This page contain all the diagrams of the project.
 
 This diagram has been generated using the [simpleUMLCE](https://plugins.jetbrains.com/plugin/4946-simpleumlce) plugin for IntelliJ. 
 
+[[/ressources/diagrams/DroppyDropCD_intermediate.png]]
+
+This version is less specific than the first but it shows better the interaction between the components.
+
 ## Model diagram
 [[/ressources/diagrams/DroppyDropModel.png]]
 
